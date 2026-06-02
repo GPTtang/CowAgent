@@ -1,0 +1,27 @@
+{
+  "_comment": "为社长秘书场景调好的 CowAgent 配置。复制到 CowAgent 仓库根目录改名为 config.json,再填入你的模型 key 与渠道配置。键定义见 CowAgent 的 config.py / config-template.json。",
+
+  "channel_type": "feishu",
+  "model": "claude-opus-4-8",
+  "claude_api_key": "",
+  "claude_api_base": "https://api.anthropic.com/v1",
+
+  "agent": true,
+  "knowledge": true,
+
+  "agent_max_steps": 20,
+  "agent_max_context_tokens": 50000,
+  "agent_max_context_turns": 20,
+  "enable_thinking": true,
+  "reasoning_effort": "high",
+
+  "speech_recognition": true,
+  "voice_reply_voice": false,
+
+  "feishu_app_id": "",
+  "feishu_app_secret": "",
+  "feishu_stream_reply": true,
+
+  "web_host": "0.0.0.0",
+  "web_password": "请设置一个强密码"
+}

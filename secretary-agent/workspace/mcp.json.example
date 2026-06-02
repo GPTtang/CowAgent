@@ -1,0 +1,25 @@
+{
+  "_comment": "把本文件改名为 mcp.json 放到 ~/cow/ 下,按需取消注释/填写。CowAgent 会热加载(改完下一条消息生效)。日历/邮件等 MCP server 需自行选型;以下为占位示例,命令与参数请替换为你实际使用的 server。",
+
+  "mcpServers": {
+
+    "calendar": {
+      "_disabled_hint": "示例:Google Calendar / CalDAV / 飞书日历 的 MCP server。替换 command/args/env 后生效。",
+      "command": "npx",
+      "args": ["-y", "<your-calendar-mcp-server>"],
+      "env": {
+        "CALENDAR_API_KEY": "填入你的密钥"
+      }
+    },
+
+    "email": {
+      "_disabled_hint": "示例:IMAP/SMTP 或 Gmail/Outlook 的 MCP server,用于读未读、发邮件(发送动作受 RULE.md 确认约束)。",
+      "command": "npx",
+      "args": ["-y", "<your-email-mcp-server>"],
+      "env": {
+        "EMAIL_USER": "you@example.com",
+        "EMAIL_PASSWORD_OR_TOKEN": "填入"
+      }
+    }
+  }
+}
